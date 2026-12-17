@@ -1,0 +1,42 @@
+.gitignore
+  h_e53bb7ef9bdf3c 1-5
+Cargo.toml
+  h_e53bb7ef9bdf3c 1-35
+LICENSE
+  h_e53bb7ef9bdf3c 1-21
+README.md
+  h_e53bb7ef9bdf3c 1-72
+src/discover.rs
+  h_e53bb7ef9bdf3c 1-462
+src/git.rs
+  h_e53bb7ef9bdf3c 1-349
+src/github.rs
+  h_e53bb7ef9bdf3c 1-76
+src/main.rs
+  h_e53bb7ef9bdf3c 1-328
+src/model.rs
+  h_e53bb7ef9bdf3c 1-319
+src/output.rs
+  h_e53bb7ef9bdf3c 1-500
+src/process.rs
+  h_e53bb7ef9bdf3c 1-473
+src/reap.rs
+  h_e53bb7ef9bdf3c 1-336
+src/size.rs
+  h_e53bb7ef9bdf3c 1-251
+src/tui.rs
+  h_e53bb7ef9bdf3c 1-674
+tests/integration.rs
+  h_e53bb7ef9bdf3c 1-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15101a1426dcab05e573d26f6bea994f1e5e66a4",
+  "prompts": {},
+  "humans": {
+    "h_e53bb7ef9bdf3c": {
+      "author": "Peter Clement <peterclmnt@gmail.com>"
+    }
+  }
+}
